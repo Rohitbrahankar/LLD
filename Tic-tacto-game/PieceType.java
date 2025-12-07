@@ -1,4 +1,4 @@
- class Enum pieceType {
+public enum PieceType {
     X,
     O;
- }
+}
